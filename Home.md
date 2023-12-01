@@ -1,5 +1,5 @@
 Welcome to the DataScience wiki!
 
-![Alt text](/Users/swethaguruju/Downloads/prep buddy frst page)
+![](https://www.linkedin.com/in/swetha-guruju/)
 
 
